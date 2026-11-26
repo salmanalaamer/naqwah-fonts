@@ -1,0 +1,7 @@
+/* خط ثمانية (thmanyah sans) لمتجر نقوة الزيت — ملفات الخط الأصلية دون تعديل.
+   الترخيص: https://font.thmanyah.com/licenses */
+@font-face{font-family:"thmanyah sans";font-style:normal;font-weight:400;font-display:swap;src:url("thmanyahsans-Regular.otf") format("opentype")}
+@font-face{font-family:"thmanyah sans";font-style:normal;font-weight:500;font-display:swap;src:url("thmanyahsans-Medium.otf") format("opentype")}
+@font-face{font-family:"thmanyah sans";font-style:normal;font-weight:700;font-display:swap;src:url("thmanyahsans-Bold.otf") format("opentype")}
+/* مد الحرف الأخير (الياء والألف المقصورة) كما في البنرات */
+html[lang="ar"] body, html[dir="rtl"] body{font-feature-settings:"swsh" 1}
