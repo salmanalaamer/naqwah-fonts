@@ -20,3 +20,8 @@ html body .btn--close-sm.close-mobile-menu.close-mobile-menu.close-mobile-menu{d
 #page-main-title{gap:.3em}
 /* آراء العملاء في الرئيسية: إخفاء أي رأي بلا نص تلقائيًا (نجوم فقط) */
 .s-block--testimonials .swiper-slide:has(.testimonial__text > p:first-child:empty){display:none!important}
+/* بعد إخفاء الآراء الفارغة: الثيم يعرض النص للشريحة «النشطة» فقط، فنُظهره لكل الشرائح الظاهرة */
+.s-block--testimonials .swiper-slide .testimonial{opacity:1!important}
+.s-block--testimonials .swiper-slide .testimonial__text p{display:block!important}
+.s-block--testimonials .swiper-slide .testimonial__text > div{display:flex!important}
+.s-block--testimonials .swiper-slide .testimonial__rating{display:block!important}
