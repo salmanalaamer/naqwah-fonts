@@ -18,3 +18,5 @@ html body .btn--close-sm.close-mobile-menu.close-mobile-menu.close-mobile-menu{d
 .s-block__title h2,.s-block__title h3{font-size:20px!important;font-weight:700!important}
 /* عنوان صفحة التصنيف: مسافة بين الاسم وعدد المنتجات */
 #page-main-title{gap:.3em}
+/* آراء العملاء في الرئيسية: إخفاء أي رأي بلا نص تلقائيًا (نجوم فقط) */
+.s-block--testimonials .swiper-slide:has(.testimonial__text > p:first-child:empty){display:none!important}
