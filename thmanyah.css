@@ -10,3 +10,11 @@ html[lang="ar"] body, html[dir="rtl"] body{font-feature-settings:"swsh" 1}
 .product-subtitle{line-height:1.7!important;padding-bottom:.35em!important}
 /* قائمة الجوال: الثيم يعرض زرّي إغلاق؛ نُبقي الزر الداخلي ونخفي الأحمر الخارجي */
 html body .btn--close-sm.close-mobile-menu.close-mobile-menu.close-mobile-menu{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important}
+/* الشارة الترويجية على سطرين بدل قصّها بنقاط */
+.product-block .badge--ribbon{white-space:normal!important;text-overflow:clip!important;line-height:1.35!important;padding:6px 9px!important}
+/* زر «أضف إلى السلة» في شريط صفحة المنتج بارتفاع مريح للمس */
+.sticky-product-bar salla-add-product-button button{min-height:44px!important;font-size:15px!important}
+/* عناوين أقسام الرئيسية أوضح */
+.s-block__title h2,.s-block__title h3{font-size:20px!important;font-weight:700!important}
+/* عنوان صفحة التصنيف: مسافة بين الاسم وعدد المنتجات */
+#page-main-title{gap:.3em}
