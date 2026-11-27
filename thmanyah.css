@@ -25,3 +25,27 @@ html body .btn--close-sm.close-mobile-menu.close-mobile-menu.close-mobile-menu{d
 .s-block--testimonials .swiper-slide .testimonial__text p{display:block!important}
 .s-block--testimonials .swiper-slide .testimonial__text > div{display:flex!important}
 .s-block--testimonials .swiper-slide .testimonial__rating{display:block!important}
+/* التذييل على الجوال: نسخة مضغوطة (شعار أصغر، وصف بسطرين، روابط في صفوف، وسائل الدفع في صف واحد) */
+@media (max-width:767px){
+.store-footer{padding-bottom:84px!important}
+.store-footer .store-footer__inner{padding-top:14px!important;padding-bottom:6px!important}
+.store-footer .footer_logo{margin-bottom:6px!important}
+.store-footer .footer_logo img{max-height:54px!important;width:auto!important}
+.store-footer .footer_top>p{font-size:12.5px!important;line-height:1.7!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden!important;margin-bottom:8px!important}
+.store-footer .footer_top>p:empty{display:none!important}
+.store-footer .footer-social-outer{margin-bottom:6px!important}
+.store-footer .footer-bottom__inside-footer-top{padding-top:2px!important;padding-bottom:2px!important}
+.store-footer .sbc-wrapper{margin-top:4px!important;margin-bottom:4px!important}
+.store-footer salla-trust-badges{margin-top:0!important;margin-bottom:0!important}
+.store-footer .footer-contact{margin-bottom:8px!important}
+.store-footer .footer-contact .s-contacts-title,.store-footer .footer-contact h3{font-size:14px!important;margin-bottom:6px!important}
+.store-footer .footer-links{margin-bottom:6px!important}
+.store-footer .footer-links>h3{font-size:14px!important;margin-bottom:6px!important}
+.store-footer .footer-list{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:6px 16px!important}
+.store-footer .footer-list__item{margin:0!important}
+.store-footer .footer-list__item a{margin:0!important;font-size:12.5px!important;line-height:1.5!important;white-space:nowrap!important}
+.store-footer .footer-foot>span{margin-top:8px!important;margin-bottom:0!important}
+.store-footer .footer-foot>span p{margin-bottom:0!important}
+.store-footer .s-payments-list{flex-wrap:nowrap!important;justify-content:center!important;gap:4px!important}
+.store-footer .s-payments-list-item{width:30px!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important}
+}
