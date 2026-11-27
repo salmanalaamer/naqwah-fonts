@@ -49,3 +49,22 @@ html body .btn--close-sm.close-mobile-menu.close-mobile-menu.close-mobile-menu{d
 .store-footer .s-payments-list{flex-wrap:nowrap!important;justify-content:center!important;gap:4px!important}
 .store-footer .s-payments-list-item{width:30px!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important}
 }
+/* التذييل على الجوال — ضغط إضافي: بلا وصف ولا عناوين فرعية، شعار 44px */
+@media (max-width:767px){
+.store-footer{padding-bottom:76px!important}
+.store-footer .store-footer__inner{padding-top:10px!important;padding-bottom:0!important}
+.store-footer .footer_logo{margin-bottom:2px!important}
+.store-footer .footer_logo img{max-height:44px!important}
+.store-footer .footer_top>p{display:none!important}
+.store-footer .footer-social-outer{margin-bottom:2px!important}
+.store-footer .sbc-wrapper{margin:0!important}
+.store-footer .sbc-wrapper p{font-size:12px!important}
+.store-footer .sbc-icon{padding-top:2px!important;padding-bottom:2px!important}
+.store-footer .footer-contact{margin-bottom:4px!important}
+.store-footer .footer-contact .s-contacts-title,.store-footer .footer-contact h3,.store-footer .footer-links>h3{display:none!important}
+.store-footer .footer-links{margin-bottom:4px!important}
+.store-footer .footer-list{gap:2px 14px!important}
+.store-footer .footer-list__item a{font-size:12px!important}
+.store-footer .footer-foot{margin-bottom:0!important}
+.store-footer .footer-foot>span{margin-top:4px!important;font-size:11.5px!important}
+}
