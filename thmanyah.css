@@ -102,3 +102,14 @@ html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-tri
 html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-trigger>button.tab-trigger.tab-trigger.is-active.is-active *{color:#fff!important}
 html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-trigger>button.tab-trigger.tab-trigger.inactive.inactive{background:transparent!important;background-color:transparent!important;color:#58623f!important}
 html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-trigger>button.tab-trigger.tab-trigger.inactive.inactive *{color:#58623f!important}
+/* تبويبات الرئيسية: أيقونة القسم داخل كل تبويب (قناع يأخذ لون النص: أخضر عادي، أبيض للنشط) */
+.aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text{display:inline-flex!important;align-items:center!important;gap:6px!important}
+.aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text::before{content:"";flex:0 0 auto;width:22px;height:22px;background-color:currentColor;-webkit-mask:var(--nq-tab-icon) center/contain no-repeat;mask:var(--nq-tab-icon) center/contain no-repeat}
+.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(1){--nq-tab-icon:url("icons/olive-oil.svg")}
+.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(2){--nq-tab-icon:url("icons/honey.svg")}
+.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(3){--nq-tab-icon:url("icons/pickles.svg")}
+.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(4){--nq-tab-icon:url("icons/dates.svg")}
+.aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(1){--nq-tab-icon:url("icons/dairy.svg")}
+.aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(2){--nq-tab-icon:url("icons/thyme.svg")}
+.aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(3){--nq-tab-icon:url("icons/care.svg")}
+.aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(4){--nq-tab-icon:url("icons/bundles.svg")}
