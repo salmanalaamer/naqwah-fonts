@@ -127,3 +127,7 @@ html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-tri
 .aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text::before{width:26px!important;height:26px!important}
 .aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text>span{font-size:11.5px!important;line-height:1.25!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;text-align:center!important;display:block!important}
 }
+/* التذييل على الجوال: إعادة إظهار الوصف التعريفي تحت الشعار، مختصرًا بسطر واحد */
+@media (max-width:767px){
+.store-footer .footer_top>p:not(:empty){display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-size:12px!important;line-height:1.6!important;margin:2px 0 6px!important;padding-inline:6px!important;text-align:center!important;color:#3d3328!important;-webkit-line-clamp:unset!important}
+}
