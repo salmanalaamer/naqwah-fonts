@@ -118,3 +118,12 @@ html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-tri
 .aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(2){--nq-tab-icon:url("icons/thyme-c.svg");--nq-tab-icon-on:url("icons/thyme-w.svg")}
 .aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(3){--nq-tab-icon:url("icons/care-c.svg");--nq-tab-icon-on:url("icons/care-w.svg")}
 .aali-products-tabs~.aali-products-tabs .tabs salla-button.tab-trigger:nth-child(4){--nq-tab-icon:url("icons/bundles-c.svg");--nq-tab-icon-on:url("icons/bundles-w.svg")}
+/* تبويبات الرئيسية على الجوال: الأربعة في صف واحد بلا سحب (الأيقونة فوق والاسم تحتها) */
+@media (max-width:767px){
+.aali-products-tabs .tabs{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;overflow:visible!important;padding:0 10px 16px!important}
+.aali-products-tabs .tabs salla-button.tab-trigger{display:block!important;width:100%!important;min-width:0!important;margin:0!important}
+html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-trigger>button.tab-trigger.tab-trigger{width:100%!important;height:100%!important;min-height:76px!important;padding:8px 2px 7px!important;white-space:normal!important;border-radius:12px!important}
+.aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text{flex-direction:column!important;gap:4px!important;width:100%!important;justify-content:center!important}
+.aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text::before{width:26px!important;height:26px!important}
+.aali-products-tabs .tabs salla-button.tab-trigger>button .s-button-text>span{font-size:11.5px!important;line-height:1.25!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;text-align:center!important;display:block!important}
+}
