@@ -132,3 +132,8 @@ html body .aali-products-tabs .tabs salla-button.tab-trigger.tab-trigger.tab-tri
 .store-footer .footer_top{min-width:0!important;max-width:100%!important;overflow:hidden!important}
 .store-footer .footer_top>p:not(:empty){display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;align-self:stretch!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-size:12px!important;line-height:1.6!important;margin:2px 0 6px!important;padding-inline:6px!important;text-align:center!important;color:#3d3328!important;-webkit-line-clamp:unset!important}
 }
+/* تذييل الجوال: جملة تعريفية قصيرة مكتملة بدل الوصف المقصوص بنقاط (النص الأصلي يبقى في الصفحة) */
+@media (max-width:767px){
+.store-footer .footer_top>p:not(:empty){font-size:0!important;line-height:0!important;text-overflow:clip!important}
+.store-footer .footer_top>p:not(:empty)::after{content:"متجر متخصص في زيت زيتون الجوف البِكر والزعتر والعسل";display:block;font-size:clamp(10px,3.2vw,12px);line-height:1.6;white-space:nowrap;color:#3d3328}
+}
